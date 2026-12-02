@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            box-sizing:border-box;
+            margin: 20;
+            text-align: center;
+            font-family: sans-serif;
+            font-weight: 700;
+        }
+
+
+
+        caption{
+            font-size: 24px;
+        }
+
+        table{
+            width: 100%;
+            table-layout: fixed;
+            & td {padding: 20px;}
+        }
+
+            
+        .r0 td:nth-child(1){
+            background-color: red;
+        }
+        .r0 td:nth-child(2){
+            background-color: #00FF00;
+        }
+        .r0 td:nth-child(3){
+            background-color: #0000FF;
+        }
+
+        .c1{
+            display: flex;
+            padding: 0;
+        }
+
+        .c1 div{
+            flex: 1;
+            padding:20px
+        }
+
+        .c1 div:nth-child(1){
+            background-color: #FFF000;
+        }
+        .c1 div:nth-child(2){
+            background-color: #FF0000;
+        }
+        .c1 div:nth-child(3){
+            background-color: #FF00FF;
+        }
+        .c1 div:nth-child(4){
+            background-color: #0000FF;
+        }
+        .c1 div:nth-child(5){
+            background-color: #00FFFF;
+        }
+        .c1 div:nth-child(6){
+            background-color: #00FF00;
+        }
+
+
+        .r1 td:nth-child(1){
+            background-color: #FFFF80;
+        }
+        .r1 td:nth-child(2){
+            background-color: #FF8080;
+        }
+        .r1 td:nth-child(3){
+            background-color: #FF80FF;
+        }
+        .r1 td:nth-child(4){
+            background-color: #8080FF;
+        }
+        .r1 td:nth-child(5){
+            background-color: #80FFFF;
+        }
+        .r1 td:nth-child(6){
+            background-color: #80FF80;
+        }
+        .r2 td:nth-child(1){
+            background-color: #FFFFC0;
+        }
+        .r2 td:nth-child(2){
+            background-color: #FFC0C0;
+        }
+        .r2 td:nth-child(3){
+            background-color: #FFC0FF;
+        }
+        .r2 td:nth-child(4){
+            background-color: #C0C0FF;
+        }
+        .r2 td:nth-child(5){
+            background-color: #C0FFFF;
+        }
+        .r2 td:nth-child(6){
+            background-color: #C0FFC0;
+        }
+
+        .c2{
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+            padding: 0;
+
+        }
+
+        .c2 div{
+            flex: 1;
+            padding:20px
+        }
+
+        .c2 div:nth-child(1){
+            background-color: #C0C000;
+        }
+        .c2 div:nth-child(2){
+            background-color: #C00000;
+        }
+        .c2 div:nth-child(3){
+            background-color: #C000C0;
+        }
+        .c2 div:nth-child(4){
+            background-color: #0000C0;
+        }
+        .c2 div:nth-child(5){
+            background-color: #00C0C0;
+        }
+        .c2 div:nth-child(6){
+            background-color: #00C000;
+        }
+        .c2 div:nth-child(7){
+            background-color: #808000;
+        }
+        .c2 div:nth-child(8){
+            background-color: #800000;
+        }
+        .c2 div:nth-child(9){
+            background-color: #800080;
+        }
+        .c2 div:nth-child(10){
+            background-color: #000080;
+        }
+        .c2 div:nth-child(11){
+            background-color: #008080;
+        }
+        .c2 div:nth-child(12){
+            background-color: #008000;
+        }
+
+
+
+    </style>
+</head>
+<body>
+    <table class="t1">
+        <caption> Colores Primarios</caption>
+        <tr class="r0">
+            <td>#FF0000</td>
+            <td>#00FF00</td>
+            <td>#0000FF</td>
+        </tr>
+    </table>
+    <div class="sec">
+        <h2>Colores Secundarios</h2>
+        <ul class="c1">
+            <div>#FFF000</div>
+            <div>#FF0000</div>
+            <div>#FF00FF</div>
+            <div>#0000FF</div>
+            <div>#00FFFF</div>
+            <div>#00FF00</div>
+        </ul>
+    </div>
+    <table>
+        <caption> Para hacer los colores mas claros Suma en hexadecimal</caption>
+        <tr class="r1">
+            <td>#FFFF80</td>
+            <td>#FF8080</td>
+            <td>#FF80FF</td>
+            <td>#8080FF</td>
+            <td>#80FFFF</td>
+            <td>#80FF80</td>
+        </tr>
+        <tr class="r2">
+            <td>#FFFFC0</td>
+            <td>#FFC0C0</td>
+            <td>#FFC0FF</td>
+            <td>#C0C0FF</td>
+            <td>#C0FFFF</td>
+            <td>#C0FFC0</td>
+        </tr>
+    </table>
+    <div class="sec">
+        <h2>Para hacer los colores mas claros Resta en hexadecimal</h2>
+        <ul class="c2">
+            <div>#C0C000</div>
+            <div>#00C000</div>
+            <div>#C000C0</div>
+            <div>#0000C0</div>
+            <div>#00C0C0</div>
+            <div>#00C000</div>
+            <div>#808000</div>
+            <div>#800000</div>
+            <div>#800080</div>
+            <div>#000080</div>
+            <div>#008080</div>
+            <div>#008000</div>
+        </ul>
+    </div>
+    
+</body>
+</html>

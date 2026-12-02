@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        box-sizing: border-box;
+        
+      }
+      body {
+        width: 95%;
+        margin: 5px;
+        font-family: sans-serif;
+      }
+      .container {
+        width: 100%;
+        border: 1px solid black;
+        padding: 5px;
+      }
+      a {
+        text-align: center;
+        display: inline-block;
+        width: 128px;
+        height: 40px;
+        text-decoration: none;
+        line-height: 40px;
+        font-family: Impact, sans-serif;
+      }
+      nav a {
+        &:first-child {
+          background-color: #ff1493;
+        }
+        &:last-child {
+          background-color: #ff6347;
+        }
+        &:nth-child(2) {
+          background-color: #bc8f8f;
+        }
+        margin: 0 40px 40px 0;
+      }
+
+      article {
+        margin-bottom: 20px;
+        padding: 20px 0 0 20px;
+        height: 60vh;
+        & h2 {
+          text-align: left;
+        }
+        & a {
+          display: block;
+          background-color: #008000;
+          color: white;
+          border-radius: 5px;
+          margin-bottom: 50px;
+        }
+        &:nth-of-type(1) {
+          background-color: #bbb;
+          color: white;
+        }
+        &:nth-of-type(2) {
+          background-color: #ff8c00;
+        }
+        &:nth-of-type(3) {
+          background-color: cyan;
+        }
+        &:target{
+            font-family: 'Courier New', Courier, monospace;
+            background-color: black;
+            color:white;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h2 id="ini"></h2>
+      <nav>
+        <a href="#a1">Primero</a>
+        <a href="#a2">Segundo</a>
+        <a href="#a3">Tercero</a>
+      </nav>
+      <article id="a1">
+        <h2>Articulo 1</h2>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex ut
+          provident quasi nostrum sed ratione repellendus! Modi soluta eligendi
+          veritatis ipsum nemo, eaque, magni recusandae nisi qui consequuntur
+          ducimus possimus?
+        </p>
+        <a href="#ini">Volver</a>
+      </article>
+      <article id="a2">
+        <h2>Articulo 2</h2>
+        <p>
+          Aspernatur quisquam explicabo, impedit veritatis esse quos porro
+          temporibus reiciendis nam. Accusamus omnis est velit pariatur,
+          molestias nihil officiis animi ipsa magni aperiam soluta. Quisquam
+          officia esse perferendis repudiandae pariatur!
+        </p>
+        <a href="#ini">Volver</a>
+      </article>
+      <article  id="a3">
+        <h2>Articulo 3</h2>
+        <p>
+          Impedit placeat omnis error iusto corrupti atque dolore quibusdam quam
+          consequatur fugit laudantium, vitae repudiandae quasi voluptate,
+          corporis quas et incidunt assumenda, optio repellendus. Accusamus
+          sequi iusto alias labore modi.
+        </p>
+        <a href="#ini">Volver</a>
+      </article>
+    </div>
+  </body>
+</html>

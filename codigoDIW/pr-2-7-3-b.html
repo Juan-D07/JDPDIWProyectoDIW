@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practica 2-7-3</title>
+    <style>
+        * {
+            box-sizing: border-box; font-family: sans-serif;
+            font-weight: 600;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        /* body {
+            margin: 5px;
+        } */
+
+        .container {
+            width: 100%;
+            height: 100vh;
+            background: #34495e;
+           
+            overflow: hidden;
+        }
+
+        .header1 img{
+            width: 100%;
+            display: block;
+        }
+
+        header {
+            color:white;
+            position: relative;
+            width: 100%;
+            height: 72px;
+            background:#232f3e;
+           
+            input{
+                display: none;
+                &:checked ~ nav{
+                    left: 0;
+                }
+                &:checked ~ .lblClose{
+                    left: 0;
+                    opacity: 1;
+                }
+            }
+            & .lblHbger {
+                z-index: 5;
+                position: relative;
+                top: 10px;left: 5px;
+                display: block;
+                width: 104px;
+                height: 48px;
+                background:#232f3e;
+                
+                padding-top: 10px;
+                border-radius: 3px;
+                &:hover{border: 2px solid white;}
+                cursor: pointer;
+
+                & span {
+                    display: block;
+                    width: 44px;
+                    height: 5px;
+                    background: white;
+                    margin-left: 5px;
+                    box-shadow: 0px 11px 0px white,
+                        0px 22px 0px white;
+                }
+                strong{
+                    display: inline-block;
+                    position: relative;
+                    left: 55px;
+                       
+
+                }
+
+            }  /*hbger  */
+
+            nav{
+                position: absolute;
+                top:0 ;
+                z-index: 10;
+                width: 300px;
+                height: 100vh;
+                background:#ffffff;
+                overflow-y: auto;
+                left: -100%;
+                transition: 0.3s ease-in-out ;
+                a{
+                    display: block;
+                    width: 100%;height: 40px;    
+                    color: #8a8a8a;
+                    
+                    
+                    text-decoration: none;
+                    padding-left: 10px;
+                    line-height: 40px;
+                    &:hover{   background: #ee82ee;      }
+                    &:nth-of-type(1){background: #232f3e; color: white;}
+                } 
+                span{
+                    display: block;width: 100%;
+                    font-weight: bold;
+                    font-size: 1.2rem;
+                    border-top: 1px solid #bbb;
+                    padding-left: 10px;
+                    
+                }  
+            }/* nav */
+
+            .lblClose{
+                position: absolute;
+                width: 100vw;height: 100vh;
+                top: 0;
+                left: 0;
+                display: block;
+                opacity:0;
+                background-color: rgba(0, 0, 0, 0.7);
+                transition: opacity 0.5s ease-in-out;
+                
+            }
+            #closeNav:checked ~ nav{
+                left:-100%;
+            }
+            #closeNav:checked ~ .lblClose {
+                opacity: 0;
+            }
+
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <header>    
+            <div class="header1">
+                <img src="barraAmazon.png" alt="">
+            </div>        
+            <input type="radio" name="rd" id="openNav">  
+            <input type="radio" name="rd" id="closeNav">         
+            <label for="openNav" class="lblHbger">
+                <span></span>
+                <strong>Todo</strong>
+            </label> 
+
+            <nav>                
+                <a href="#">#bcspnHola, identificate</a>
+                <span>Tendencias</span>
+                <a href="#">Los más vendidos</a>
+                <a href="#"> Vender en Amazon</a>
+                <span >Dispositivos y contenido  de Amazon</span>
+                <a href="#">Hola, identificate</a>
+                <a href="#">Tendencias</a>
+                <a href="#">Los más vendidos</a>
+                <a href="#"> Vender en Amazon</a>
+                <a href="#">Los más vendidos</a>
+                <a href="#"> Vender en Amazon</a>
+                <a href="#">Los más vendidos</a>
+                <a href="#"> Vender en Amazon</a>
+                 <span >Buscar por departamento</span>
+                <a href="#"> Libros</a>
+                <a href="#"> Cine, TV y Música </a>
+                <a href="#"> Cine, TV y Música </a>
+                <a href="#"> Libros</a>
+                <a href="#"> Cine, TV y Música </a>
+                <a href="#"> Cine, TV y Música </a>
+                <a href="#"> Libros</a>
+                <a href="#"> Cine, TV y Música </a>
+                <a href="#"> Cine, TV y Música </a>
+                <a href="#"> Libros</a>
+                <a href="#"> Cine, TV y Música </a>
+                <a href="#"> Cine, TV y Música </a>
+
+            </nav>
+            <label for="closeNav" class="lblClose"></label>
+
+        </header>
+
+        <div class="content">
+            <img src="fondoAmazon.PNG" alt="xd">
+        </div>
+
+    </div>
+</body>
+
+</html>

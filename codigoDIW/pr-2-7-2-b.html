@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            box-sizing: border-box;
+            font-family: sans-serif;
+        }
+        body{
+            margin:5px;
+        }
+
+        main{
+            position: relative;
+            margin: auto;
+            width: 600px;
+            height: 600px;
+            background-color: #eee;
+            overflow: hidden;
+        }
+        input{display: none;}
+        #mm{
+            display: block;
+            width: max-content;
+            text-transform: uppercase;
+            font-weight: bold;
+            font-size: 1.3rem;
+            background-color: #008080;
+            border-radius: 6px;
+            color: white;
+            padding: 10px;
+            
+        }
+        article{
+            width: 100%;height: 100%;
+            position:absolute; top:50px;
+            background-color: #226546cd;
+            left:-100%;
+            transition: all 0.5s ease-in-out;
+            & label{
+                display: inline-block;
+                position: absolute;
+                right: 10px;top:10px;
+                width:48px;
+                height: 48px;
+                background-color: #ff6347;
+                text-align: center;
+                line-height: 48px;
+                font-size: 1.5rem;
+                border-radius: 60%;
+                font-weight: bold;
+                color: white;
+            }
+
+            & p{
+                width: 80%;
+                position: absolute;
+                top:50%;left:50%;
+                transform: translate(-50%,-50%);
+                background-color: #666;
+                font-family: Arial, Helvetica, sans-serif;
+                font-weight: 900;
+                padding: 10px;
+            }
+        }
+        #mostrar:checked ~ article{
+            left: 0;
+        }
+
+
+    </style>
+</head>
+<body>
+    
+        <main>
+            <h2>Ventana Modal con :checked y radio buttons</h2>
+            <input type="radio" name="rd" id="mostrar">
+            <label for="mostrar" id="mm">Mostrar modar</label>
+            <input type="radio" name="rd" id="cerrar">
+            <article>
+                <label for="cerrar">X</label>
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Alias sed doloremque ut repellat iure rem nam consectetur a impedit totam aspernatur provident molestiae, voluptates eos mollitia natus maiores blanditiis, ipsam dolorem vero! Laborum reprehenderit cumque est veritatis eos explicabo nisi debitis quo similique assumenda voluptates cupiditate labore excepturi, illum odit ab, nulla repudiandae voluptas cum ratione natus. Modi, earum nam?
+                </p>
+            </article>
+        </main>
+</body>
+</html>
