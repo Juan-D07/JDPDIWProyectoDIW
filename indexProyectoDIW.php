@@ -211,7 +211,7 @@
         <footer>
             <address>
                 <p class="foo-txt">
-                    © 2026 <span ><a class="miweb-link" href="../JDPDWESProyectoDWES/indexProyectoDWES.php" >Juan Miguel Dominguez</a></span> Todos los derechos reservados.
+                    © 2026 <span ><a class="miweb-link" href="../JDPDWESProyectoDWES/indexProyectoDWES.php" >Juan Miguel Dominguez</a></span> Todos los derechos reservados
                     <a href="https://github.com/Juan-D07/JDPDIWProyectoDIW" target="_blank"> <img class="github" src="webroot/images/github.png"  alt="Github logo"/></a>
                 </p>
             </address>
